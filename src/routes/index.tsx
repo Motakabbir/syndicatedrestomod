@@ -197,30 +197,42 @@ function Intro() {
             <>
               Not Just Ownership.
               <br />
-              <span className="text-bone/40">Participation.</span>
+              <span className="text-bone/40">Participation. Experience. Reward.</span>
             </>
           }
         />
         <div className="grid md:grid-cols-2 gap-16">
           <div className="reveal space-y-6 text-bone/70 text-lg leading-relaxed">
             <p>
-              This is not a traditional build, its a project designed to be an inclusive and open
-              source showcase and built to be driven and experienced.
+              This isn't a traditional build. It's an inclusive, open-source showcase of automotive
+              innovation, created not simply to be admired, but to be driven, experienced and
+              enjoyed.
             </p>
             <p>
-              This is a <span className="text-acid">syndicated restomod build</span> where
-              participants join the creation and future of a unique automotive asset.
+              <span className="text-acid">Syndicated Restomod</span> brings together a community of
+              participants to fund, influence and share in the creation of a unique, one-of-one
+              automotive asset.
+            </p>
+            <p>
+              Membership goes beyond supporting the build. Once completed, syndicate members will
+              enjoy privileged access to the car for three years, through a rotational use programme
+              and exclusive track days, providing genuine opportunities to get behind the wheel and
+              experience the car first-hand.
             </p>
           </div>
           <div className="reveal space-y-6 text-bone/60 leading-relaxed">
             <p>
-              Syndicate members will support and experience the project through funding the
-              development of this one-of-one car, staying engaged with every phase of the build, and
-              ultimately gaining privileged access to the finished asset while sharing in the
-              potential appreciation of its value over time.
+              Members remain connected throughout every stage of its development, sharing in the
+              journey from initial concept to finished vehicle, and enjoying the collective
+              experience of bringing something exceptional to life.
+            </p>
+            <p>
+              At the end of the three-year experience period, the vehicle can be realised as an
+              asset, with any proceeds distributed in accordance with the syndicate agreement.
             </p>
             <p className="font-display text-bone text-xl pt-4 border-t border-white/10">
-              From strip-down to final drive — you are part of it.
+              It's a different approach to automotive ownership: participate in the creation, enjoy
+              the experience, and share in the potential financial reward.
             </p>
           </div>
         </div>
